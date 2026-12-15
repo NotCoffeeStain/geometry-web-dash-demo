@@ -1,6 +1,6 @@
 # Geometry Dash web port: playable demo
 
-**Play it: https://skornuta.github.io/geometry-web-dash-demo/**
+**Play it: https://geometryweb.me**
 
 # Check out the full repo here! 
 I will take it down later as it has some assets from the real game. https://github.com/skornuta/geometry-web-dash
