@@ -4,6 +4,19 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
     <title>Geometry Dash — Web Port</title>
+    <!-- visitor statistics (Google Tag Manager), on the live site only -->
+    <script>
+      if (/(^|\.)geometryweb\.me$/.test(location.hostname)) {
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        gtag('js', new Date());
+        var t = document.createElement('script');
+        t.async = true;
+        t.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-NCZHKTTH';
+        document.head.appendChild(t);
+      }
+    </script>
     <style>
       html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
       #game { display: block; width: 100vw; height: 100vh; }
@@ -20,7 +33,7 @@
       @media (orientation: portrait) and (pointer: coarse) { #rotate { display: flex; } }
       #boot small { display: block; margin-top: 12px; font-weight: 400; font-size: 13px; opacity: .6; }
     </style>
-    <script type="module" crossorigin src="./assets/index-j4TZdpd6.js"></script>
+    <script type="module" crossorigin src="./assets/index-C-tMEujG.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-G4ToChc6.css">
   </head>
   <body>
